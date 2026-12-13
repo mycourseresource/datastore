@@ -1,758 +1,1754 @@
----
 ct:
   title: Computing Terms
-  rev: 0.8
-  updated: 26/11/2025 13:29
+  rev: '0.9'
+  updated: 13/12/2026 22:50
   format: English
   required_keys:
-    - key: term
-      purpose: The actual term.
-    - key: desc
-      purpose: The description for the term. If applicable, include the the abbreviation or acronym in parentheses, e.g. "Wireless Fidelity (Wi-Fi)".
-      defined_format_options:
-        - abbr: "Identified term as abbreviation or acronym, e.g. \"abbr: File Transfer Protocol (FTP)\". The 'see' key for further lookup is optional."
-        - aka: "Identifies term as also known as, e.g. \"aka: Main Logic Board (MLB)\". Will require the 'see' key for further lookup."
-    - key: code
-      purpose: Links term with a module.
+  - term: null
+    purpose: The actual term.
+  - desc: null
+    purpose: The description for the term. If applicable, include the abbreviation
+      or acronym in parentheses, e.g. "Wireless Fidelity (Wi-Fi)".
+    defined_format_options:
+    - abbr: 'Identified term as abbreviation or acronym, e.g. "abbr: File Transfer
+        Protocol (FTP)". The ''see'' key for further lookup is optional.'
+    - aka: 'Identifies term as also known as, e.g. "aka: Main Logic Board (MLB)".
+        Will require the ''see'' key for further lookup.'
+  - code: null
+    purpose: Links term with a module.
   optional_keys:
-    - key: see
-      purpose: Listing of Related Term(s)
+  - see: null
+    purpose: Listing of Related Term(s)
   modules:
-    - code: 5N0548
-      title: Computer Systems Hardware
-    - code: 5N0583
-      title: ICT Security Policy and Management
-    - code: 5N2434
-      title: Virtualisation Support
-    - code: 5N2927
-      title: Programming & Design Principles
-    - code: 5N2929
-      title: Networking Essentials
-    - code: 6N0720
-      title: Network Security
-    - code: 6N0733
-      title: Network Infrastructure
-    - code: 6N0735
-      title: Information Technology Administration
-    - code: 6N1294
-      title: Virtualisation Support
-    - code: 6N1411
-      title: Systems Software
-    - code: 6N2093
-      title: Physical and Logical Networking
-    - code: 5N18396
-      title: Maths for Information Technology
-    - code: 5N2066
-      title: Statistics
-    - code: AI
-      title: AI Terms
+    5N0548: Computer Systems Hardware
+    5N0583: ICT Security Policy and Management
+    5N2066: Statistics
+    5N2434: Virtualisation Support
+    5N2927: Programming & Design Principles
+    5N2928: Operating Systems
+    5N2929: Networking Essentials
+    5N18396: Maths for Information Technology
+    6N0720: Network Security
+    6N0733: Network Infrastructure
+    6N0735: Information Technology Administration
+    6N1294: Virtualisation Support
+    6N1411: Systems Software
+    6N2093: Physical and Logical Networking
+    AI: AI Terms
   data:
-    - term: MLO
-      desc: "abbr: Multilink Operation"
-      see:
-        - Multilink Operation (MLO)
-      code:
-        - 6N2093
-        - 6N0733
-        - 6N0720
-        - 5N2929
-        - 5N0548
-    - term: Multilink Operation (MLO)
-      desc: Wi-Fi 7 introduced MLO, allowing a Wi-Fi device to simultaneously use multiple frequency bands or channels (e.g., 2.4 GHz, 5 GHz, or 6 GHz) to send and receive data.
-      code:
-        - 6N2093
-        - 6N0733
-        - 6N0720
-        - 5N2929
-        - 5N0548    
-    - term: Measures of Average
-      desc: "aka: Measures of Central Tendency"
-      see: 
-        - Measures of Central Tendency
-        - Mean
-        - Median
-        - Mode
-      code:
-        - 5N2066
-        - 5N18396
-    - term: Averages
-      desc: "aka: Measures of Central Tendency"
-      see: 
-        - Measures of Central Tendency
-        - Mean
-        - Median
-        - Mode
-      code:
-        - 5N2066
-        - 5N18396
-    - term: Measures of Central Tendency
-      desc: Statistics that describe the centre or typical value of a data set. The main measures of central tendency are the mean (average), median (middle value), and mode (most frequent value).
-      see: 
-        - Mean
-        - Median
-        - Mode
-      code:
-        - 5N2066
-        - 5N18396
-    - term: Mean
-      desc: The average of a set of numbers, found by adding all the values together and dividing by the total count of values.
-      see: 
-        - Measures of Central Tendency
-        - Median
-        - Mode
-      code:
-        - 5N2066
-        - 5N18396
-    - term: Median
-      desc: The middle value in a data set after the values have been arranged in order from smallest to largest. If there is an even number of values, the median is the mean of the two middle values.
-      see: 
-        - Measures of Central Tendency
-        - Mean
-        - Mode
-      code:
-        - 5N2066
-        - 5N18396
-    - term: Mode
-      desc: The value that appears most frequently in a data set. A data set may have one mode, more than one mode, or no mode if no values repeat.
-      see: 
-        - Measures of Central Tendency
-        - Mean
-        - Median
-      code:
-        - 5N2066
-        - 5N18396
-    - term: Quantitative Data
-      desc: Data that is measurable and expressed in numbers. It represents quantities, amounts, or frequencies and can be analyzed statistically.
-      code:
-        - 5N18396
-        - 5N2066
-    - term: Numerical Data
-      desc: "aka: Quantitative Data"
-      see: 
-        - Quantitative Data
-      code:
-        - 5N18396
-        - 5N2066
-    - term: Qualitative Data
-      desc: Data that is descriptive and non-numerical. It represents qualities, characteristics, or attributes and is often analyzed for patterns or themes.
-      code:
-        - 5N18396
-        - 5N2066
-    - term: Metadata
-      desc: Metadata is "data about data", defining and describing the characteristics of other data. It gives context to a piece of information so it can be understood, organized, or used more effectively.
-      code:
-        - 5N18396
-        - 5N2927
-        - 5N2066  
-    - term: Metainformation
-      desc: "aka: Metadata"
-      see: 
-        - Metadata
-      code:
-        - 5N18396
-        - 5N2927
-        - 5N2066  
-    - term: Natural Language Processing (NLP)
-      desc: Field of artificial intelligence (AI) that focuses on enabling computers to understand, interpret, and generate human language. It combines linguistics, computer science, and machine learning to perform tasks such as text classifications & summarization, sentiment analysis, translation, speech (speech-to-text & text-to-speech), and conversational AI (chatbots).
-      code:
-        - AI
-    - term: NLP
-      desc: "abbr: Natural Language Processing"
-      see: 
-        - Natural Language Processing (NLP)
-      code:
-        - AI
-    - term: Motherboard
-      desc: A computer systems' main printed circuit board holding the CPU and its input and output controllers. It may also hold, or provide connectivity to, other system chips and peripherals.
-      code:
-        - 5N0548see
-    - term: AI
-      desc: "abbr: Artificial Intelligence"
-      see: 
-        - Artificial Intelligence (AI)
-      code:
-        - AI
-    - term: Artificial Intelligence (AI)
-      desc: The field of computer science focusing on creating systems that can perform tasks normally requiring human intelligence such as understanding language, recognizing patterns, making decisions, and solving problems. It uses data and algorithms to learn from experience, adapt to new information, and improve performance over time.
-    - term: Gen AI
-      desc: "abbr: Generative AI"
-      see: 
-        - Generative AI (Gen AI)
-      code:
-        - AI
-    - term: Generative AI (Gen AI)
-      desc: A branch of artificial intelligence focusing on creating new, original content by learning patterns from existing data. Unlike traditional AI, which primarily analyzes or classifies information, generative AI can produce novel outputs such as text, images, music, code, and even video. It works by training on large datasets to understand the structure and relationships within the data, then uses that understanding to generate content that is coherent and often creative. Applications of generative AI ranges from chatbots and virtual assistants to image synthesis, content creation, drug discovery, and design.
-      code:
-        - AI
-    - term: MLOps
-      desc: "abbr: Machine Learning Operations"
-      see: 
-        - Machine Learning Operations (MLOps)
-      code:
-        - AI
-    - term: Machine Learning Operations (MLOps)
-      desc: Focuses on automating workflows, improving reliability, ensuring reproducibility, and enabling continuous integration and delivery of ML systems. It is a set of practices that combines machine learning, software engineering, and DevOps.
-      code:
-        - AI
-    - term: DIKW Pyramid
-      desc: The Data, Information, Knowledge, Wisdom (DIKW) Pyramid is a hierarchical model that represents how raw data is transformed into information, then knowledge, and ultimately wisdom. It illustrates the increasing value and context added at each level, showing how simple facts evolve into meaningful insights and informed decision-making.
-      code:
-        - 5N2066
-    - term: DIKW Hierarchy
-      desc: "aka: DIKW Pyramid"
-      see: 
-        - DIKW Pyramid
-      code:
-        - 5N2066
-    - term: MLB
-      desc: "abbr: Main Logic Board"
-      see: 
-        - Main Logic Board (MLB)
-      code:
-        - 5N0583
-    - term: Main Logic Board (MLB)
-      desc: "aka: Motherboard"
-      see: 
-        - Motherboard
-      code:
-        - 5N0583
-    - term: Hypervisor
-      desc: Software that allows multiple virtual machines to run on one physical computing system.
-      see:
-        - Hypervisor 1
-        - Hypervisor 2
-      code:
-        - 5N2927
-        - 6N1411
-    - term: Hypervisor 1
-      desc: Hypervisor software that is installed as the host operating system, interacting directly with the systems hardware.
-      code:
-        - 5N2927
-        - 6N1411
-    - term: Bare-Metal Hypervisor
-      desc: "aka: Hypervisor 1" 
-      see: 
-        - Hypervisor 1
-      code:
-        - 5N2927
-        - 6N1411
-    - term: Native Hypervisor
-      desc: "aka: Hypervisor 1"
-      see: 
-        - Hypervisor 1
-      code:
-        - 5N2927
-        - 6N1411
-    - term: Hypervisor 2
-      desc: Hypervisor software that is installed on top of an host operating system, interacting with the system hardware via the host operating system.
-      code:
-        - 5N2927
-        - 6N1411
-    - term: Embedded Hypervisor
-      desc: "aka: Hypervisor 2"
-      see: 
-        - Hypervisor 2
-      code:
-        - 5N2927
-        - 6N1411
-    - term: Hosted Hypervisor
-      desc: "aka: Hypervisor 2"
-      see: 
-        - Hypervisor 2
-      code:
-        - 5N2927
-        - 6N1411
-    - term: Floppy Disk
-      desc: A flexible removable magnetic disk (typically encased in a hard plastic shell) for storing data.
-      code:
-        - 5N0548
-        - 5N2434
-        - 6N0720
-        - 6N0733
-        - 6N0735
-        - 6N1294
-        - 6N1411
-    - term: Python
-      desc: One type of coding language. A scripting language known for its simplicity, versatility and massive library support.
-      code:
-        - 5N2434
-        - 5N0583
-        - 5N2927
-        - 5N2929
-        - 6N0720
-        - 6N0733
-        - 6N0735
-        - 6N1294
-        - 6N1411
-        - 6N2093
-    - term: DHCP
-      desc: "abbr: Dynamic Host Configurations Protocol"
-      see: 
-        - Dynamic Host Configurations Protocol (DHCP)
-      code:
-        - 5N0548
-        - 5N0583
-        - 5N2434
-        - 5N2929
-        - 6N0720
-        - 6N0733
-        - 6N0735
-        - 6N1294
-        - 6N1411
-        - 6N2093
-    - term: MFP
-      desc: "abbr: Multifunctional Printer"
-      see: 
-        - Multifunctional Printer (MFP)
-        - Multifunctional Device (MFD)
-      code:
-        - 5N0548
-        - 5N2929
-    - term: MFD
-      desc: "abbr: Multifunction Device"
-      see: 
-        - Multifunctional Device (MFD)
-        - Multifunctional Printer (MFP)
-      code: 
-        - 5N0548
-        - 5N2929
-    - term: Multifunctional Printer (MFP)
-      desc: A computer printer supporting a variety of functions otherwise handled by separate equipment, such as copiers, printers, scanners, and facsimiles. See also MFD, a device usually larger in size and with more features and options when compared to a MFP.
-      code:
-        - 5N0548
-        - 5N2929
-    - term: Multifunctional Device (MFD)
-      desc: A computer peripheral supporting a variety of functions otherwise handled by separate equipment, such as copiers, printers, scanners, and facsimiles. See also MFP, a device usually smaller in size and fewer features and options when compared to a MFD.
-      code:
-        - 5N0548
-        - 5N2929
-    - term: Dynamic Host Configurations Protocol (DHCP)
-      desc: A client/server protocol that allows automatically assigning IP addresses to clients and other details such as default gateway and DNS addresses.
-      code:
-        - 5N2929
-        - 5N2434
-        - 6N0733
-        - 6N0720
-        - 6N2093
-        - 6N1411
-        - 6N1294
-    - term: FTP
-      desc: "abbr: File Transfer Protocol"
-      see: 
-        - File Transfer Protocol (FTP)
-      code:
-        - 6N0733
-        - 6N0720
-        - 6N2093
-        - 6N1294
-        - 5N2929
-        - 5N2928
-        - 5N2434
-    - term: File Transfer Protocol (FTP)
-      desc: Protocol that allows a client to download and upload a file over the internet from a server.
-      code:
-        - 6N0733
-        - 6N0720
-        - 6N2093
-        - 6N1294
-        - 5N2929
-        - 5N2928
-        - 5N2434
-    - term: DNS
-      desc: "abbr: Domain Name System"
-      see: 
-        - Domain Name System (DNS)
-      code:
-        - 6N0733
-        - 6N0720
-        - 6N2093
-        - 6N1411
-        - 6N1294
-        - 5N0583
-        - 5N2928
-        - 5N2929
-        - 5N2434
-    - term: Domain Name System (DNS)
-      desc: Translates domain names into a IP address allowing clients to access websites or other network devices with a domain name.
-      code:
-        - 6N0733
-        - 6N0720
-        - 6N2093
-        - 6N1411
-        - 6N1294
-        - 5N0583
-        - 5N2928
-        - 5N2929
-        - 5N2434
-    - term: SSH
-      desc: "abbr: Secure Shell"
-      see: 
-        - Secure Shell (SSH)
-      code:
-        - 6N0733
-        - 6N0735
-        - 6N0720
-        - 6N2093
-        - 6N1411
-        - 6N1294
-        - 5N0583
-        - 5N2928
-        - 5N2929
-        - 5N2434
-    - term: Secure Shell (SSH)
-      desc: A network communication protocol allowing two computers to communicate and share data.
-      code:
-        - 6N0733
-        - 6N0735
-        - 6N0720
-        - 6N2093
-        - 6N1411
-        - 6N1294
-        - 5N0583
-        - 5N2928
-        - 5N2929
-        - 5N2434
-    - term: IPS
-      desc: "abbr: Intrusion Prevention System"
-      see:
-        - Intrusion Prevention System (IPS)
-      code:
-        - 5N0583
-        - 6N0720
-        - 6N0733
-        - 6N0735
-        - 6N1294
-        - 6N1411
-    - term: Intrusion Prevention System (IPS)
-      desc: A network tool that continuously monitors a network for malicious activity and takes action to prevent it.
-      code:
-        - 5N0583
-        - 6N0720
-        - 6N0733
-        - 6N0735
-        - 6N1294
-        - 6N1411
-    - term: API
-      desc: "abbr: Application Programming Interface"
-      see: 
-        - Application Programming Interface (API)
-      code: 
-        - 5N2927
-        - 5N2434
-        - 6N0735
-        - 6N1294
-        - 6N1411
-        - 5N18396
-        - 5N2066
-    - term: Application Programming Interface (API)
-      desc: A type of software interface that allows two or more computer applications to communicate with each other.
-      code:
-        - 5N2927
-        - 5N2434
-        - 6N0735
-        - 6N1294
-        - 6N1411
-        - 5N18396
-        - 5N2066
-    - term: Wi-Fi
-      desc: "abbr: Wireless Fidelity"
-      see:
-        - Wireless Fidelity (Wi-Fi)
-      code:
-        - 5N0548
-        - 5N0583
-        - 5N2927
-        - 5N2929
-        - 6N0720
-        - 6N0733
-        - 6N0735
-        - 6N2093
-    - term: Wireless Fidelity (Wi-Fi)
-      desc: Wireless network protocols commonly used for local area networking of computers and other Wi-Fi enabled electronic equipment.
-      code:
-        - 5N0548
-        - 5N0583
-        - 5N2927
-        - 5N2929
-        - 6N0720
-        - 6N0733
-        - 6N0735
-        - 6N2093
-    - term: Mainframe
-      desc: A high-performance computer with very large amounts of memory and data processors, capable to process billions of simple calculations and transactions in real-time. Used for commercial databases, transaction servers and applications that require high resiliency, security and agility.
-      code:
-        - 5N0548
-        - 5N2927
-        - 5N2929
-        - 6N0735
-    - term: Workstation
-      desc: A computer systems that are specifically designed and configured to meet the most demanding professional workloads and workflows, with defined features relating to performance, reliability, data integrity, scalability, and expandability.
-      code:
-        - 5N0548
-        - 5N2927
-        - 5N2929
-        - 6N0735
-    - term: Dataset
-      desc: A structured collection of data. It typically contains multiple rows (observations) and multiple columns(values or attributes). In Coding, an example of a dataset could be a CSV file containing customer names, ages, and purchases. In Mathematics, an example of a dataset could be a finite set of numbers. In Statistics, an example of a dataset could be a table where each row is a person and each column is a characteristic (e.g., height, age, income).
-      see:
-        - Structured Dataset
-        - Unstructured Dataset
-      code:
-        - 5N18396
-        - 5N2927
-        - 5N2066
-    - term: Structured Dataset
-      desc: A structured dataset is data arranged in a clear, predictable format, commonly a tabular structure with columns and rows. In Coding, an example of a structured dataset could be tabular data stored in a rigid format such as a table, relational database, spreadsheet, CSV, or a dataframe. In Mathematics, an example of a structured dataset could be a set of data points that follow a consistent arrangement, allowing them to be treated as matrix-like objects. In Statistics, an example of a structured dataset could be a table where each row is a patient and columns include blood pressure, age, and treatment group.
-      see:
-        - Dataset
-        - Unstructured Dataset
-      code:
-        - 5N18396
-        - 5N2927
-        - 5N2066
-    - term: Unstructured Dataset
-      desc: An unstructured dataset is a collection of data that doesn’t follow a fixed row-and-column format. The information may be text, images, audio, video, or logs. It often requires preprocessing, parsing, or feature extraction to make it usable in analysis or computation. In Coding, examples of a unstructured datasets would be text documents, emails, social media posts, images, audio/video files, or JSON files without a strict schema. In Mathematics, examples of a unstructured datasets would be a set of elements without a clear, uniform arrangement requiring transformation before mathematical operations can be applied. In Statistics, examples of unstructured datasets would be data that cannot be directly used in standard statistical tables or models, e.g. images, audio, video, or text such as written customer reviews that require sentiment scores.
-      see:
-        - Dataset
-        - Structured Dataset
-      code:
-        - 5N18396
-        - 5N2927
-        - 5N2066
-    - term: EULA
-      desc: "abbr: End-User License Agreement"
-      see: 
-        - End-User License Agreement (EULA)
-      code: 
-        - 5N0548
-        - 5N0583
-        - 5N2434
-        - 5N2927
-        - 6N1294
-        - 6N1411
-    - term: End-User License Agreement (EULA)
-      desc: A legal contract between a software provider and a end-user, outlining the specific terms, conditions, and restrictions for the use of the software or digital service. 
-      code:
-        - 5N0548
-        - 5N0583
-        - 5N2434
-        - 5N2927
-        - 6N1294
-        - 6N1411
-    - term: Selection Structure
-      desc: A selection structure makes decisions in a program. It is a control structure that allows a program to choose between different paths of execution based on a condition.
-      see:
-        - Simple Selection
-        - Double Selection
-        - Multiple Selection
-        - Control Structure
-        - Selection Control
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Simple Selection
-      desc: A selection structure that executes a block of code only if a condition is true (if statement).
-      see:
-        - Double Selection
-        - Multiple Selection
-        - Selection Structure
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Double Selection
-      desc: A selection structure that chooses to execute between two block of code alternatives (if-else statement).
-      see:
-        - Simple Selection
-        - Multiple Selection
-        - Selection Structure
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Multiple Selection
-      desc: "A selection structure that chooses to executes between many possible block of code alternatives (if-alternative if-else statement / e.g. in Python: if-elif-else statement)."
-      see:
-        - Simple Selection
-        - Double Selection
-        - Selection Structure
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Control Structure
-      desc: A structure controlling the order that instructions are executed in a program.
-      see:
-        - Sequential Structure
-        - Sequential Control
-        - Selection Structure
-        - Selection Control
-        - Iterative Structure
-        - Iterative Control
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Sequential Structure
-      desc: A selection structure where program statements are executed one after another, in the order they appear.
-      see:
-        - Control Structure
-        - Sequential Control
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Iterative Structure
-      desc: A selection structure where a block of code is repeated multiple times, usually until a condition is met. It is also called looping structure.
-      see:
-        - Control Structure
-        - Iterative Control
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Looping Structure
-      desc: "aka: Iterative Structure"
-      see:
-        - Iterative Structure
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Sequential Control
-      desc: The concept that dictates program flow of executing statements in sequential order.
-      see:
-        - Sequential Structure
-        - Selection Control
-        - Selection Structure
-        - Iterative Control
-        - Iterative Structure
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Selection Control
-      desc: The concept that dictates program flow of choosing a path based on a condition.
-      see:
-        - Selection Structure
-        - Sequential Control
-        - Sequential Structure
-        - Iterative Control
-        - Iterative Structure
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Iterative Control
-      desc: The concept that dictates program flow of repeating a block of code until a condition is met.
-      see:
-        - Iterative Structure
-        - Sequential Control
-        - Sequential Structure
-        - Selection Control
-        - Selection Structure
-      code:
-        - 5N18396
-        - 5N2927
-    - term: Dummy Terminal
-      desc: "aka: Dumb Terminal"
-      see: 
-        - Dumb Terminal
-      code:
-        - 6N1411
-        - 6N1294
-        - 6N0733
-        - 5N2929
-        - 5N2927
-        - 5N2434
-        - 5N0548
-    - term: Dumb Terminal
-      desc: An early form of computer terminal, commonly used with mainframe or minicomputer systems, providing only basic input and output functionality, such as a keyboard and display, without local processing or storage.
-      see:
-        - Thin Client
-        - Thick Client
-      code:
-        - 6N1411
-        - 6N1294
-        - 6N0733
-        - 5N2929
-        - 5N2927
-        - 5N2434
-        - 5N0548
-    - term: Rich Client
-      desc: "aka: Thick Client"
-      see: 
-        - Thick Client
-      code:
-        - 6N1411
-        - 6N1294
-        - 6N0733
-        - 5N2929
-        - 5N2927
-        - 5N2434
-        - 5N0548
-    - term: Fat Client
-      desc: "aka: Thick Client"
-      see: 
-        - Thick Client
-      code:
-        - 6N1411
-        - 6N1294
-        - 6N0733
-        - 5N2929
-        - 5N2927
-        - 5N2434
-        - 5N0548
-    - term: Thick Client
-      desc: A computer system or software application that performs the majority of its processing locally, possessing its own operating system, CPU, and storage, which enables it to run independently and support rich user interfaces or resource-intensive tasks.
-      see:
-        - Thin Client
-        - Dumb Terminal
-      code:
-        - 6N1411
-        - 6N1294
-        - 6N0733
-        - 5N2929
-        - 5N2927
-        - 5N2434
-        - 5N0548
-    - term: Thin Client
-      desc: A computer system or software application that relies primarily on a remote server for processing, storage, and application execution, with local resources limited to basic input/output, networking, and user interface rendering.
-      see:
-        - Thick Client
-        - Dumb Terminal
-      code:
-        - 6N1411
-        - 6N1294
-        - 6N0733
-        - 5N2929
-        - 5N2927
-        - 5N2434
-        - 5N0548
-    - term: SSO
-      desc: "abbr: Single Sign-On"
-      see: 
-        - Single Sign-On (SSO)
-      code: 
-        - 6N1411
-        - 6N1294
-        - 6N0735
-        - 6N0720
-        - 5N2929
-        - 5N2927
-        - 5N2434
-        - 5N0583
-    - term: Single Sign-On (SSO)
-      desc: An authentication method that allows users to log in and gain access to multiple systems with a single ID that is managed by centralized authentication servers.
-      code:
-        - 6N1411
-        - 6N1294
-        - 6N0735
-        - 6N0720
-        - 5N2929
-        - 5N2927
-        - 5N2434
-        - 5N0583
-    - term: IPO Cycle
-      desc: "abbr: Input-Process-Output Cycle"
-      see: 
-        - Input-Process-Output Cycle (IPO Cycle)
-      code: 
-        - 5N18396
-        - 5N2927
-    - term: Input-Process-Output Cycle (IPO Cycle)
-      desc: A fundamental concept in computing that describes the logical sequence of steps by which a computer takes an input, processes it, and produces a meaningful output.
-      code:
-        - 5N18396
-        - 5N2927
+  - term: 6-bit Byte
+    desc: A historical binary unit consisting of 6 bits. In early computing, a byte
+      referred to a group of bits used to represent a character or unit of information.
+      Its length varied between computer manufacturers and was not standardised or
+      limited to 6 bits.
+    see:
+    - Word
+    - Byte
+    - Octet
+    - Nibble
+    - Crumb
+    - Bit
+    code:
+    - 5N18396
+    - 5N0548
+    - 5N2929
+  - term: AI
+    desc: 'abbr: Artificial Intelligence'
+    see:
+    - Artificial Intelligence (AI)
+    - Generative AI (Gen AI)
+    code:
+    - AI
+  - term: API
+    desc: 'abbr: Application Programming Interface'
+    see:
+    - Application Programming Interface (API)
+    code:
+    - 5N2927
+    - 5N2434
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 5N18396
+    - 5N2066
+  - term: Application Programming Interface (API)
+    desc: A type of software interface that allows two or more computer applications
+      to communicate with each other.
+    code:
+    - 5N2927
+    - 5N2434
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 5N18396
+    - 5N2066
+  - term: Argument
+    desc: The actual value passed to the function when it is called.Arguments provide
+      the actual input values that the function uses during execution.
+    see:
+    - Parameter
+    code:
+    - 5N2927
+  - term: Arithmetic Equation
+    desc: An equation involving numbers, arithmetic operations and possibly unknown
+      values represented by variables.
+    see:
+    - Equation
+    - Numerical Equation
+    code:
+    - 5N18396
+    - 5N2066
+  - term: Artificial Intelligence (AI)
+    desc: The field of computer science focusing on creating systems that can perform
+      tasks normally requiring human intelligence such as understanding language,
+      recognizing patterns, making decisions, and solving problems. It uses data and
+      algorithms to learn from experience, adapt to new information, and improve performance
+      over time.
+    see:
+    - Generative AI (Gen AI)
+    code:
+    - AI
+  - term: Averages
+    desc: 'aka: Measures of Central Tendency'
+    see:
+    - Measures of Central Tendency
+    - Mean
+    - Median
+    - Mode
+    code:
+    - 5N2066
+    - 5N18396
+  - term: Bare-Metal Hypervisor
+    desc: 'aka: Hypervisor 1'
+    see:
+    - Hypervisor 1
+    code:
+    - 5N2434
+    - 6N1294
+  - term: Bit
+    desc: The smallest unit of digital information, representing 0 or 1. The unit
+      symbol for a byte is an lowercase b.
+    see:
+    - Word
+    - 6-bit Byte
+    - Byte
+    - Octet
+    - Nibble
+    - Crumb
+    code:
+    - 5N18396
+    - 5N0548
+    - 5N2929
+  - term: Byte
+    desc: A binary unit consisting of typically 8 bits, which is the standard length
+      for a byte in modern computing. The unit symbol for a byte is an uppercase B.
+    see:
+    - Word
+    - 6-bit Byte
+    - Octet
+    - Nibble
+    - Crumb
+    - Bit
+    code:
+    - 5N18396
+    - 5N0548
+    - 5N2929
+  - term: C
+    desc: A general-purpose compiled language often used for operating systems and
+      embedded software.
+    see:
+    - Compiled Language
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: C++
+    desc: A general-purpose compiled programming language often used for developing
+      software and applications.
+    see:
+    - Compiled Language
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: CIDR
+    desc: abbr. Classless Inter-Domain Routing
+    see:
+    - Classless Inter-Domain Routing (CIDR)
+    - CIDR Notation
+    code:
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 5N18396
+    - 6N0720
+    - 6N0733
+    - 6N1294
+    - 6N2093
+  - term: CIDR Notation
+    desc: A compact way of writing an IP address and indicating the number of bits
+      used for the network portion (IP address/CIDR prefix length, e.g. 192.168.100.25/28).
+    see:
+    - Classless Inter-Domain Routing (CIDR)
+    code:
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 5N18396
+    - 6N0720
+    - 6N0733
+    - 6N1294
+    - 6N2093
+  - term: Classless Inter-Domain Routing (CIDR)
+    desc: A method used in networking to divide networks into smaller subnets.
+    see:
+    - CIDR Notation
+    code:
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 5N18396
+    - 6N0720
+    - 6N0733
+    - 6N1294
+    - 6N2093
+  - term: Coding
+    desc: The act of writing instructions in a programming language.
+    see:
+    - Software Development
+    - Programming
+    - Scripting
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Compiled Language
+    desc: A programming language whose code is translated by a compiler into another
+      form before execution, commonly machine code or an intermediate representation.
+    see:
+    - Programming Language
+    - Interpreted Language
+    - Machine Code
+    - Java
+    - C
+    - C++
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Control Structure
+    desc: A structure controlling the order that instructions are executed in a program.
+    see:
+    - Sequential Structure
+    - Sequential Control
+    - Selection Structure
+    - Selection Control
+    - Iterative Structure
+    - Iterative Control
+    code:
+    - 5N2927
+  - term: Crumb
+    desc: A binary unit consisting of 2 bits. A crumb is half a nibble.
+    see:
+    - Word
+    - 6-bit Byte
+    - Byte
+    - Octet
+    - Nibble
+    - Bit
+    code:
+    - 5N18396
+    - 5N0548
+    - 5N2929
+  - term: CSS
+    desc: A style sheet language used to design and format web pages, controlling
+      layouts, colours, fonts and visual appearance.
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Dataset
+    desc: A structured collection of data. It typically contains multiple rows (observations)
+      and multiple columns(values or attributes). In Coding, an example of a dataset
+      could be a CSV file containing customer names, ages, and purchases. In Mathematics,
+      an example of a dataset could be a finite set of numbers. In Statistics, an
+      example of a dataset could be a table where each row is a person and each column
+      is a characteristic (e.g., height, age, income).
+    see:
+    - Structured Dataset
+    - Unstructured Dataset
+    code:
+    - 5N18396
+    - 5N2927
+    - 5N2066
+  - term: Decryption
+    desc: Process of converting encrypted data (cipher-text) into its original readable
+      form (plain-text) using the appropriate algorithm and decryption key.
+    see:
+    - Encryption
+    - Hashing
+    code:
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+  - term: DHCP
+    desc: 'abbr: Dynamic Host Configurations Protocol'
+    see:
+    - Dynamic Host Configurations Protocol (DHCP)
+    code:
+    - 5N0548
+    - 5N0583
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: DIKW Hierarchy
+    desc: 'aka: DIKW Pyramid'
+    see:
+    - DIKW Pyramid
+    code:
+    - 5N2066
+  - term: DIKW Pyramid
+    desc: The Data, Information, Knowledge, Wisdom (DIKW) Pyramid is a hierarchical
+      model that represents how raw data is transformed into information, then knowledge,
+      and ultimately wisdom. It illustrates the increasing value and context added
+      at each level, showing how simple facts evolve into meaningful insights and
+      informed decision-making.
+    code:
+    - 5N2066
+  - term: DNS
+    desc: 'abbr: Domain Name System'
+    see:
+    - Domain Name System (DNS)
+    code:
+    - 6N0733
+    - 6N0720
+    - 6N2093
+    - 6N1411
+    - 6N1294
+    - 5N0583
+    - 5N2928
+    - 5N2929
+    - 5N2434
+  - term: Domain Name System (DNS)
+    desc: Translates domain names into a IP address allowing clients to access websites
+      or other network devices with a domain name.
+    code:
+    - 6N0733
+    - 6N0720
+    - 6N2093
+    - 6N1411
+    - 6N1294
+    - 5N0583
+    - 5N2928
+    - 5N2929
+    - 5N2434
+  - term: Double Selection
+    desc: A selection structure that chooses to execute between two block of code
+      alternatives (if-else statement).
+    see:
+    - Selection Structure
+    - Simple Selection
+    - Multiple Selection
+    - Control Structure
+    - Sequential Structure
+    - Sequential Control
+    - Selection Control
+    - Iterative Structure
+    - Iterative Control
+    code:
+    - 5N2927
+  - term: Dumb Terminal
+    desc: An early form of computer terminal, commonly used with mainframe or minicomputer
+      systems, providing only basic input and output functionality, such as a keyboard
+      and display, without local processing or storage.
+    see:
+    - Thin Client
+    - Thick Client
+    code:
+    - 5N0548
+    - 5N2434
+    - 5N2928
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: Dummy Terminal
+    desc: 'aka: Dumb Terminal'
+    see:
+    - Dumb Terminal
+    code:
+    - 5N0548
+    - 5N2434
+    - 5N2928
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: Dynamic Host Configurations Protocol (DHCP)
+    desc: A client/server protocol that allows automatically assigning IP addresses
+      to clients and other details such as default gateway and DNS addresses.
+    code:
+    - 5N0548
+    - 5N0583
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Embedded Hypervisor
+    desc: 'aka: Hypervisor 2'
+    see:
+    - Hypervisor 2
+    code:
+    - 5N2434
+    - 6N1294
+  - term: Encryption
+    desc: Process of converting readable data (plain-text) into an unreadable format
+      (cipher-text) using an algorithm and a key to prevent unauthorized access.
+    see:
+    - Decryption
+    - Hashing
+    code:
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+  - term: End-User License Agreement (EULA)
+    desc: A legal contract between a software provider and a end-user, outlining the
+      specific terms, conditions, and restrictions for the use of the software or
+      digital service.
+    code:
+    - 5N0548
+    - 5N0583
+    - 5N2434
+    - 5N2927
+    - 6N1294
+    - 6N1411
+  - term: Equation
+    desc: A mathematical statement that two expressions are equal, indicated by the
+      equals sign (=).
+    see:
+    - Arithmetic Equation
+    - Numerical Equation
+    code:
+    - 5N18396
+    - 5N2066
+  - term: EULA
+    desc: 'abbr: End-User License Agreement'
+    see:
+    - End-User License Agreement (EULA)
+    code:
+    - 5N0548
+    - 5N0583
+    - 5N2434
+    - 5N2927
+    - 6N1294
+    - 6N1411
+  - term: Fat Client
+    desc: 'aka: Thick Client'
+    see:
+    - Thick Client
+    code:
+    - 5N0548
+    - 5N2434
+    - 5N2928
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: File Transfer Protocol (FTP)
+    desc: Protocol that allows a client to download and upload a file over the internet
+      from a server.
+    see:
+    - File Transfer Protocol (FTP)
+    code:
+    - 6N0733
+    - 6N0720
+    - 6N2093
+    - 6N1294
+    - 5N2929
+    - 5N2928
+    - 5N2434
+  - term: Floppy Disk
+    desc: A flexible removable magnetic disk (typically encased in a hard plastic
+      shell) for storing data.
+    code:
+    - 5N0548
+    - 5N2434
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: Flowchart
+    desc: 'A visual diagram mapping out a algorithm, process, or workflow step by
+      step using standard shapes connected by arrows.Popular shapes are: an oval as
+      a terminator to indicate the start and end, a rectangle for a process, a diamond
+      for a decision with a YES/NO or TRUE/FALSE outcome, and a parallelogram for
+      data input or output. The arrows to show the sequence of steps.'
+    see:
+    - Pseudocode
+    code:
+    - 5N2927
+  - term: FTP
+    desc: 'abbr: File Transfer Protocol'
+    see:
+    - File Transfer Protocol (FTP)
+    code:
+    - 6N0733
+    - 6N0720
+    - 6N2093
+    - 6N1294
+    - 5N2929
+    - 5N2928
+    - 5N2434
+  - term: GDPR
+    desc: abbr. General Data Protection Regulation
+    see:
+    - General Data Protection Regulation (GDPR)
+    code:
+    - 5N0583
+    - 6N0720
+  - term: Gen AI
+    desc: 'abbr: Generative AI'
+    see:
+    - Generative AI (Gen AI)
+    - Artificial Intelligence (AI)
+    code:
+    - AI
+  - term: General Data Protection Regulation (GDPR)
+    desc: A European Union regulation establishing rules for the collection, processing,
+      storage, protection, and sharing of personal data. GDPR applies to organisations
+      operating within the EU/EEA and, in certain circumstances, organisations outside
+      the EU processing personal data of individuals in the EU.
+    code:
+    - 5N0583
+    - 6N0720
+  - term: Generative AI (Gen AI)
+    desc: A branch of artificial intelligence focusing on creating new, original content
+      by learning patterns from existing data. Unlike traditional AI, which primarily
+      analyzes or classifies information, generative AI can produce novel outputs
+      such as text, images, music, code, and even video. It works by training on large
+      datasets to understand the structure and relationships within the data, then
+      uses that understanding to generate content that is coherent and often creative.
+      Applications of generative AI ranges from chatbots and virtual assistants to
+      image synthesis, content creation, drug discovery, and design.
+    see:
+    - Artificial Intelligence (AI)
+    code:
+    - AI
+  - term: Hashing
+    desc: Process of converting data into a fixed-length hash value using a one-way
+      mathematical function. It is commonly used for data integrity verification and
+      password storage.
+    see:
+    - Encryption
+    - Decryption
+    code:
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+  - term: Hosted Hypervisor
+    desc: 'aka: Hypervisor 2'
+    see:
+    - Hypervisor 2
+    code:
+    - 5N2434
+    - 6N1294
+  - term: HTML
+    desc: A markup language used to structure web content, defining elements such
+      as headings, paragraphs, images and links.
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Hypervisor
+    desc: Software that allows multiple virtual machines to run on one physical computing
+      system.
+    see:
+    - Hypervisor 1
+    - Hypervisor 2
+    code:
+    - 5N2434
+    - 6N1294
+  - term: Hypervisor 1
+    desc: Hypervisor software that is installed as the host operating system, interacting
+      directly with the systems hardware.
+    see:
+    - Hypervisor 2
+    code:
+    - 5N2434
+    - 6N1294
+  - term: Hypervisor 2
+    desc: Hypervisor software that is installed on top of an host operating system,
+      interacting with the system hardware via the host operating system.
+    see:
+    - Hypervisor 1
+    code:
+    - 5N2434
+    - 6N1294
+  - term: Input-Process-Output Cycle (IPO Cycle)
+    desc: A fundamental concept in computing that describes the logical sequence of
+      steps by which a computer takes an input, processes it, and produces a meaningful
+      output.
+    code:
+    - 5N2927
+    - 5N18396
+  - term: Instruction Set Architecture (ISA)
+    desc: The set of instructions that a computer processor can understand and execute.
+    see:
+    - Machine Code
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Interpreted Language
+    desc: A language whose instructions are executed by an interpreter rather than
+      being compiled directly into a standalone native executable beforehand. Modern
+      language implementations often combine compilation and interpretation.
+    see:
+    - Programming Language
+    - Compiled Language
+    - Python
+    - JavaScript
+    - PHP
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Intrusion Prevention System (IPS)
+    desc: A network tool that continuously monitors a network for malicious activity
+      and takes action to prevent it.
+    code:
+    - 5N0583
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: IPO Cycle
+    desc: 'abbr: Input-Process-Output Cycle'
+    see:
+    - Input-Process-Output Cycle (IPO Cycle)
+    code:
+    - 5N2927
+    - 5N18396
+  - term: IPS
+    desc: 'abbr: Intrusion Prevention System'
+    see:
+    - Intrusion Prevention System (IPS)
+    code:
+    - 5N0583
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: ISA
+    desc: abbr. Instruction Set Architecture
+    see:
+    - Instruction Set Architecture (ISA)
+    - Machine Code
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Iterative Control
+    desc: The concept that dictates program flow of repeating a block of code until
+      a condition is met.
+    see:
+    - Control Structure
+    - Iterative Structure
+    - Sequential Structure
+    - Sequential Control
+    - Selection Structure
+    - Selection Control
+    code:
+    - 5N2927
+  - term: Iterative Structure
+    desc: A selection structure where a block of code is repeated multiple times,
+      usually until a condition is met. It is also called looping structure.
+    see:
+    - Control Structure
+    - Iterative Control
+    - Sequential Structure
+    - Sequential Control
+    - Selection Structure
+    - Selection Control
+    code:
+    - 5N2927
+  - term: Java
+    desc: A general-purpose, programming language known for its platform independence,
+      reliability, object-oriented design and widespread use in enterprise applications.
+      It is typically compiled into bytecode and executed by the Java Virtual Machine
+      (JVM).
+    see:
+    - Compiled Language
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: JavaScript
+    desc: A interpreted scripting language known for its interactivity, flexibility
+      and ability to create dynamic web experiences.
+    see:
+    - Interpreted Language
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Least Significant Bit (LSB)
+    desc: The rightmost digit in a binary number with the lowest positional value.
+      To distinguish a bit from byte, the bit is sometimes abbreviated as a lowercase
+      b, e.g. LSb.
+    see:
+    - Most Significant Bit (MSB)
+    - Most Significant Digit (MSD)
+    - Least Significant Digit (LSD)
+    - MSB-first
+    - LSB-first
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: Least Significant Digit (LSD)
+    desc: The rightmost digit in a number with the lowest positional value.
+    see:
+    - Most Significant Digit (MSD)
+    - Most Significant Bit (MSB)
+    - Least Significant Bit (LSB)
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: Looping Structure
+    desc: 'aka: Iterative Structure'
+    see:
+    - Iterative Structure
+    code:
+    - 5N2927
+  - term: LSB
+    desc: 'abbr: Least Significant Bit (LSB)'
+    see:
+    - Least Significant Bit (LSB)
+    - Most Significant Bit (MSB)
+    - Most Significant Digit (MSD)
+    - Least Significant Digit (LSD)
+    - MSB-first
+    - LSB-first
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: LSB-first
+    desc: A bit processing, transmission or storing order starting with its Least
+      Significant Bit.
+    see:
+    - MSB-first
+    - Most Significant Bit (MSB)
+    - Least Significant Bit (LSB)
+    - Most Significant Digit (MSD)
+    - Least Significant Digit (LSD)
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: LSD
+    desc: 'abbr: Least Significant Digit (LSD)'
+    see:
+    - Least Significant Digit (LSD)
+    - Most Significant Digit (MSD)
+    - Most Significant Bit (MSB)
+    - Least Significant Bit (LSB)
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: Machine Code
+    desc: The lowest level of programming language that directly corresponds to the
+      binary instructions executed by a central processing unit.
+    see:
+    - Instruction Set Architecture (ISA)
+    - Compiled Language
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Machine Learning Operations (MLOps)
+    desc: Focuses on automating workflows, improving reliability, ensuring reproducibility,
+      and enabling continuous integration and delivery of ML systems. It is a set
+      of practices that combines machine learning, software engineering, and DevOps.
+    code:
+    - AI
+  - term: Main Logic Board (MLB)
+    desc: 'aka: Motherboard'
+    see:
+    - Motherboard
+    code:
+    - 5N0583
+  - term: Mainframe
+    desc: A high-performance computer with very large amounts of memory and data processors,
+      capable to process billions of simple calculations and transactions in real-time.
+      Used for commercial databases, transaction servers and applications that require
+      high resiliency, security and agility.
+    code:
+    - 5N0548
+    - 5N2927
+    - 5N2928
+    - 5N2929
+    - 6N0735
+  - term: Mean
+    desc: The average of a set of numbers, found by adding all the values together
+      and dividing by the total count of values.
+    see:
+    - Measures of Central Tendency
+    - Mean
+    - Median
+    - Mode
+    code:
+    - 5N2066
+    - 5N18396
+  - term: Measures of Average
+    desc: 'aka: Measures of Central Tendency'
+    see:
+    - Measures of Central Tendency
+    - Mean
+    - Median
+    - Mode
+    code:
+    - 5N2066
+    - 5N18396
+  - term: Measures of Central Tendency
+    desc: Statistics that describe the centre or typical value of a data set. The
+      main measures of central tendency are the mean (average), median (middle value),
+      and mode (most frequent value).
+    see:
+    - Mean
+    - Median
+    - Mode
+    code:
+    - 5N2066
+    - 5N18396
+  - term: Median
+    desc: The middle value in a data set after the values have been arranged in order
+      from smallest to largest. If there is an even number of values, the median is
+      the mean of the two middle values.
+    see:
+    - Measures of Central Tendency
+    - Mean
+    - Mode
+    code:
+    - 5N2066
+    - 5N18396
+  - term: Metadata
+    desc: Metadata is "data about data", defining and describing the characteristics
+      of other data. It gives context to a piece of information so it can be understood,
+      organized, or used more effectively.
+    code:
+    - 5N18396
+    - 5N2927
+    - 5N2066
+  - term: Metainformation
+    desc: 'aka: Metadata'
+    see:
+    - Metadata
+    code:
+    - 5N18396
+    - 5N2927
+    - 5N2066
+  - term: MFD
+    desc: 'abbr: Multifunction Device'
+    see:
+    - Multifunctional Device (MFD)
+    - Multifunctional Printer (MFP)
+    code:
+    - 5N0548
+    - 5N2928
+    - 5N2929
+  - term: MFP
+    desc: 'abbr: Multifunctional Printer'
+    see:
+    - Multifunctional Printer (MFP)
+    - Multifunctional Device (MFD)
+    code:
+    - 5N0548
+    - 5N2928
+    - 5N2929
+  - term: MLB
+    desc: 'abbr: Main Logic Board'
+    see:
+    - Main Logic Board (MLB)
+    code:
+    - 5N0583
+  - term: MLO
+    desc: 'abbr: Multilink Operation'
+    see:
+    - Multilink Operation (MLO)
+    code:
+    - 6N2093
+    - 6N0733
+    - 6N0720
+    - 5N2929
+    - 5N0548
+  - term: MLOps
+    desc: 'abbr: Machine Learning Operations'
+    see:
+    - Machine Learning Operations (MLOps)
+    code:
+    - AI
+  - term: Mode
+    desc: The value that appears most frequently in a data set. A data set may have
+      one mode, more than one mode, or no mode if no values repeat.
+    see:
+    - Measures of Central Tendency
+    - Mean
+    - Median
+    code:
+    - 5N2066
+    - 5N18396
+  - term: Most Significant Bit (MSB)
+    desc: The leftmost digit in a binary number with the highest positional value.
+      To distinguish a bit from byte, the bit is sometimes abbreviated as a lowercase
+      b, e.g. MSb.
+    see:
+    - Least Significant Bit (LSB)
+    - Most Significant Digit (MSD)
+    - Least Significant Digit (LSD)
+    - MSB-first
+    - LSB-first
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: Most Significant Digit (MSD)
+    desc: The leftmost digit in a number with the highest positional value.
+    see:
+    - Least Significant Digit (LSD)
+    - Most Significant Bit (MSB)
+    - Least Significant Bit (LSB)
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: Motherboard
+    desc: A computer systems' main printed circuit board holding the CPU and its input
+      and output controllers. It may also hold, or provide connectivity to, other
+      system chips and peripherals.
+    code:
+    - 5N0548
+  - term: MSB
+    desc: 'abbr: Most Significant Bit (MSB)'
+    see:
+    - Most Significant Bit (MSB)
+    - Least Significant Bit (LSB)
+    - Most Significant Digit (MSD)
+    - Least Significant Digit (LSD)
+    - MSB-first
+    - LSB-first
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: MSB-first
+    desc: A bit processing, transmission or storing order starting with its Most Significant
+      Bit.
+    see:
+    - LSB-first
+    - Most Significant Bit (MSB)
+    - Least Significant Bit (LSB)
+    - Most Significant Digit (MSD)
+    - Least Significant Digit (LSD)
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: MSD
+    desc: 'abbr: Most Significant Digit (MSD)'
+    see:
+    - Most Significant Digit (MSD)
+    - Least Significant Digit (LSD)
+    - Most Significant Bit (MSB)
+    - Least Significant Bit (LSB)
+    code:
+    - 5N2927
+    - 5N2929
+    - 5N18396
+    - 6N0733
+  - term: Multifunctional Device (MFD)
+    desc: A computer peripheral supporting a variety of functions otherwise handled
+      by separate equipment, such as copiers, printers, scanners, and facsimiles.
+      See also MFP, a device usually smaller in size and fewer features and options
+      when compared to a MFD.
+    see:
+    - Multifunctional Printer (MFP)
+    code:
+    - 5N0548
+    - 5N2928
+    - 5N2929
+  - term: Multifunctional Printer (MFP)
+    desc: A computer printer supporting a variety of functions otherwise handled by
+      separate equipment, such as copiers, printers, scanners, and facsimiles. See
+      also MFD, a device usually larger in size and with more features and options
+      when compared to a MFP.
+    see:
+    - Multifunctional Device (MFD)
+    code:
+    - 5N0548
+    - 5N2928
+    - 5N2929
+  - term: Multilink Operation (MLO)
+    desc: Wi-Fi 7 introduced MLO, allowing a Wi-Fi device to simultaneously use multiple
+      frequency bands or channels (e.g., 2.4 GHz, 5 GHz, or 6 GHz) to send and receive
+      data.
+    code:
+    - 6N2093
+    - 6N0733
+    - 6N0720
+    - 5N2929
+    - 5N0548
+  - term: Multiple Selection
+    desc: 'A selection structure that chooses to executes between many possible block
+      of code alternatives (if-alternative if-else statement / e.g. in Python: if-elif-else
+      statement).'
+    see:
+    - Selection Structure
+    - Simple Selection
+    - Double Selection
+    - Control Structure
+    - Sequential Structure
+    - Sequential Control
+    - Selection Control
+    - Iterative Structure
+    - Iterative Control
+    code:
+    - 5N2927
+  - term: National Institute of Standards and Technology (NIST)
+    desc: A US government agency providing widely recognised guidance to help organisations
+      protect information systems, manage cybersecurity risks, and establish effective
+      security controls.
+    code:
+    - 5N0583
+    - 6N0720
+  - term: Native Hypervisor
+    desc: 'aka: Hypervisor 1'
+    see:
+    - 'aka: Hypervisor 1'
+    code:
+    - 5N2434
+    - 6N1294
+  - term: Natural Language Processing (NLP)
+    desc: Field of artificial intelligence (AI) that focuses on enabling computers
+      to understand, interpret, and generate human language. It combines linguistics,
+      computer science, and machine learning to perform tasks such as text classifications
+      & summarization, sentiment analysis, translation, speech (speech-to-text & text-to-speech),
+      and conversational AI (chatbots).
+    code:
+    - AI
+  - term: Network Operations Center (NOC)
+    desc: A centralized team or facility responsible for monitoring, managing, and
+      maintaining an organisation's IT network and infrastructure to ensure everything
+      runs smoothly.
+    see:
+    - Security Operations Center (SOC)
+    code:
+    - 5N0583
+    - 5N1294
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N2093
+  - term: Neuralese
+    desc: A research term for an emerging machine-generated communication in which
+      artificial intelligence agents exchange information through learned numerical
+      representations, latent vectors or other machine-readable signals rather than
+      conventional human language.The term "Neuralese" was introduced into AI research
+      in a 2017 academic paper by Jacob Andreas, Anca Dragan and Dan Klein, researchers
+      at the University of California, Berkeley.
+    code:
+    - 5N2927
+    - AI
+  - term: Nibble
+    desc: A binary unit consisting of 4 bits. A nibble is half a byte.
+    see:
+    - Word
+    - 6-bit Byte
+    - Byte
+    - Octet
+    - Crumb
+    - Bit
+    code:
+    - 5N18396
+    - 5N0548
+    - 5N2929
+  - term: NIST
+    desc: abbr. National Institute of Standards and Technology
+    see:
+    - National Institute of Standards and Technology (NIST)
+    code:
+    - 5N0583
+    - 6N0720
+  - term: NLP
+    desc: 'abbr: Natural Language Processing'
+    see:
+    - Natural Language Processing (NLP)
+    code:
+    - AI
+  - term: Numerical Data
+    desc: 'aka: Quantitative Data'
+    see:
+    - Quantitative Data
+    code:
+    - 5N18396
+    - 5N2066
+  - term: Numerical Equation
+    desc: An equation consisting entirely of numbers and arithmetic operations, without
+      variables.
+    see:
+    - Equation
+    - Arithmetic Equation
+    code:
+    - 5N18396
+    - 5N2066
+  - term: Octet
+    desc: A binary unit consisting of exactly 8 bits. It is commonly used in networking
+      and computing. In networking, an IPv4 address consists of 4 octets, each containing
+      8 bits.
+    see:
+    - Word
+    - 6-bit Byte
+    - Byte
+    - Nibble
+    - Crumb
+    - Bit
+    code:
+    - 5N18396
+    - 5N0548
+    - 5N2929
+  - term: Parameter
+    desc: The variable defined in the function declaration.Parameters act as placeholders
+      for the values supplied when the function is called.
+    see:
+    - Argument
+    code:
+    - 5N2927
+  - term: Personal Data
+    desc: Any information relating to an identified or identifiable natural person
+      (data subject); an identifiable natural person is one who can be identified,
+      directly or indirectly, in particular by reference to an identifier such as
+      a name, an identification number, location data, an online identifier or to
+      one or more factors specific to the physical, physiological, genetic, mental,
+      economic, cultural or social identity of that natural person (Article 4(1) of
+      the General Data Protection Regulation (GDPR)).Personal data is the corresponding
+      legal term to PII under the EU GDPR. Personal Data is broader than PII and is
+      the preferred legal term under GDPR.
+    see:
+    - Personally Identifiable Information (PII)
+    code:
+    - 5N0583
+    - 6N0720
+  - term: Personally Identifiable Information (PII)
+    desc: Any information that can identify an individual, either directly or indirectly,
+      on its own or when combined with other information.PII is a term widely used
+      in US standards (such as NIST) and cybersecurity.
+    see:
+    - xyz
+    code:
+    - 5N0583
+    - 6N0720
+  - term: PHP
+    desc: A server-side interpreted scripting language known for its simplicity, ease
+      of integration and widespread use in web development.
+    see:
+    - Interpreted Language
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: PII
+    desc: abbr. Personally Identifiable Information
+    see:
+    - Personally Identifiable Information (PII)
+    - Personal Data
+    code:
+    - 5N0583
+    - 6N0720
+  - term: PKI
+    desc: abbr. Public Key Infrastructure
+    see:
+    - Public Key Infrastructure (PKI)
+    code:
+    - 5N0583
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 6N0720
+    - 6N1294
+    - 6N1411
+  - term: PoE
+    desc: 'abbr: Power over Ethernet'
+    see:
+    - Power over Ethernet (PoE)
+    code:
+    - 5N0548
+    - 5N2929
+  - term: Power over Ethernet (PoE)
+    desc: A networking technology that provides power alongside data over a single
+      physical Ethernet cable. It eliminates the need for separate power cables, or
+      electrical sockets for PoE compatible network devices.
+    code:
+    - 5N0548
+    - 5N2929
+  - term: Programming
+    desc: One of the core activities within software development. It focuses on developing
+      the logic and instructions that make software work. It involves solving problems
+      and creating instructions that computers can execute.
+    see:
+    - Software Development
+    - Coding
+    - Scripting
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Programming Language
+    desc: A formal language with defined syntax, keywords and semantic rules, used
+      for writing instructions and logic that a computer can execute.
+    see:
+    - Compiled Language
+    - Interpreted Language
+    - Python
+    - Java
+    - JavaScript
+    - PHP
+    - C
+    - C++
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Pseudocode
+    desc: 'A step-by-step and simplified outline of an algorithm or program written
+      in a plain-language without strict syntax rules or ties to a specific programming
+      language. Popular programming-style instructions are: INPUT, OUTPUT, IF ...
+      THEN ... ELSE, AND, OR, NOT, SET (to assign a value), REPEAT (for looping),
+      DEFINE (to name a bespoke function or a block of code), CALL (to call a function
+      or a block of code), and RETURN (to return to the position where a function
+      was called from.)'
+    see:
+    - Flowchart
+    code:
+    - 5N2927
+  - term: Public Key Infrastructure (PKI)
+    desc: A framework of technologies, policies, processes, and services used to create,
+      manage, distribute, validate, and revoke digital certificates and public/private
+      cryptographic keys. PKI is commonly used to secure HTTPS websites through SSL/TLS
+      certificates.
+    code:
+    - 5N0583
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 6N0720
+    - 6N1294
+    - 6N1411
+  - term: Python
+    desc: One type of interpreted coding language. A scripting language known for
+      its simplicity, versatility and massive library support.
+    see:
+    - Interpreted Language
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Qualitative Data
+    desc: Data that is descriptive and non-numerical. It represents qualities, characteristics,
+      or attributes and is often analyzed for patterns or themes.
+    see:
+    - Quantitative Data
+    code:
+    - 5N18396
+    - 5N2066
+  - term: Quantitative Data
+    desc: Data that is measurable and expressed in numbers. It represents quantities,
+      amounts, or frequencies and can be analyzed statistically.
+    see:
+    - Qualitative Data
+    code:
+    - 5N18396
+    - 5N2066
+  - term: Rich Client
+    desc: 'aka: Thick Client'
+    see:
+    - Thick Client
+    code:
+    - 5N0548
+    - 5N2434
+    - 5N2928
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: Scripting
+    desc: A particular way of using code, commonly used to automate tasks or control
+      other software.
+    see:
+    - Software Development
+    - Programming
+    - Coding
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Secure Shell (SSH)
+    desc: A network communication protocol allowing two computers to communicate and
+      share data.
+    code:
+    - 5N0548
+    - 5N0583
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: Security Operations Center (SOC)
+    desc: A centralized team responsible for monitoring, detecting, investigating,
+      and responding to cybersecurity threats to protect an organisation's IT systems,
+      networks, and data.
+    see:
+    - Network Operations Center (NOC)
+    code:
+    - 5N0583
+    - 5N1294
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N2093
+  - term: Selection Control
+    desc: The concept that dictates program flow of choosing a path based on a condition.
+    see:
+    - Control Structure
+    - Selection Structure
+    - Sequential Structure
+    - Sequential Control
+    - Iterative Structure
+    - Iterative Control
+    code:
+    - 5N2927
+  - term: Selection Structure
+    desc: A selection structure makes decisions in a program. It is a control structure
+      that allows a program to choose between different paths of execution based on
+      a condition.
+    see:
+    - Simple Selection
+    - Double Selection
+    - Multiple Selection
+    - Control Structure
+    - Sequential Structure
+    - Sequential Control
+    - Selection Control
+    - Iterative Structure
+    - Iterative Control
+    code:
+    - 5N2927
+  - term: Sequential Control
+    desc: The concept that dictates program flow of executing statements in sequential
+      order.
+    see:
+    - Control Structure
+    - Sequential Structure
+    - Selection Structure
+    - Selection Control
+    - Iterative Structure
+    - Iterative Control
+    code:
+    - 5N2927
+  - term: Sequential Structure
+    desc: A selection structure where program statements are executed one after another,
+      in the order they appear.
+    see:
+    - Control Structure
+    - Sequential Control
+    - Selection Structure
+    - Selection Control
+    - Iterative Structure
+    - Iterative Control
+    code:
+    - 5N2927
+  - term: Simple Selection
+    desc: A selection structure that executes a block of code only if a condition
+      is true (if statement).
+    see:
+    - Selection Structure
+    - Double Selection
+    - Multiple Selection
+    - Control Structure
+    - Sequential Structure
+    - Sequential Control
+    - Selection Control
+    - Iterative Structure
+    - Iterative Control
+    code:
+    - 5N2927
+  - term: Single Sign-On (SSO)
+    desc: An authentication method that allows users to log in and gain access to
+      multiple systems with a single ID that is managed by centralized authentication
+      servers.
+    code:
+    - 5N0583
+    - 5N2434
+    - 5N2927
+    - 5N2928
+    - 6N0720
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: SOC
+    desc: 'abbr: Security Operations Center'
+    see:
+    - Security Operations Center (SOC)
+    - Network Operations Center (NOC)
+    code:
+    - 5N0583
+    - 5N1294
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N2093
+  - term: Software Development
+    desc: 'The overall process of creating and maintaining software. Typically includes:
+      Requirements Gathering, Planning and Design, Programming, Coding, Testing, Deployment,
+      and Maintenance.'
+    see:
+    - Programming
+    - Coding
+    - Scripting
+    - Programming Language
+    code:
+    - 5N2434
+    - 5N0583
+    - 5N2927
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: SSH
+    desc: 'abbr: Secure Shell'
+    see:
+    - Secure Shell (SSH)
+    code:
+    - 5N0548
+    - 5N0583
+    - 5N2434
+    - 5N2928
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+    - 6N2093
+  - term: SSO
+    desc: 'abbr: Single Sign-On'
+    see:
+    - Single Sign-On (SSO)
+    code:
+    - 5N0583
+    - 5N2434
+    - 5N2927
+    - 5N2928
+    - 6N0720
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: Structured Dataset
+    desc: Data arranged in a clear, predictable format, commonly a tabular structure
+      with columns and rows. In Coding, an example of a structured dataset could be
+      tabular data stored in a rigid format such as a table, relational database,
+      spreadsheet, CSV, or a dataframe. In Mathematics, an example of a structured
+      dataset could be a set of data points that follow a consistent arrangement,
+      allowing them to be treated as matrix-like objects. In Statistics, an example
+      of a structured dataset could be a table where each row is a patient and columns
+      include blood pressure, age, and treatment group.
+    see:
+    - Dataset
+    - Unstructured Dataset
+    code:
+    - 5N18396
+    - 5N2927
+    - 5N2066
+  - term: Thick Client
+    desc: A computer system or software application that performs the majority of
+      its processing locally, possessing its own operating system, CPU, and storage,
+      which enables it to run independently and support rich user interfaces or resource-intensive
+      tasks.
+    see:
+    - Dumb Terminal
+    - Thin Client
+    code:
+    - 5N0548
+    - 5N2434
+    - 5N2928
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: Thin Client
+    desc: A computer system or software application that relies primarily on a remote
+      server for processing, storage, and application execution, with local resources
+      limited to basic input/output, networking, and user interface rendering.
+    see:
+    - Dumb Terminal
+    - Thick Client
+    code:
+    - 5N0548
+    - 5N2434
+    - 5N2928
+    - 6N0733
+    - 6N0735
+    - 6N1294
+    - 6N1411
+  - term: Unstructured Dataset
+    desc: A collection of data that doesn’t follow a fixed row-and-column format.
+      The information may be text, images, audio, video, or logs. It often requires
+      preprocessing, parsing, or feature extraction to make it usable in analysis
+      or computation. In Coding, examples of a unstructured datasets would be text
+      documents, emails, social media posts, images, audio/video files, or JSON files
+      without a strict schema. In Mathematics, examples of a unstructured datasets
+      would be a set of elements without a clear, uniform arrangement requiring transformation
+      before mathematical operations can be applied. In Statistics, examples of unstructured
+      datasets would be data that cannot be directly used in standard statistical
+      tables or models, e.g. images, audio, video, or text such as written customer
+      reviews that require sentiment scores.
+    see:
+    - Dataset
+    - Structured Dataset
+    code:
+    - 5N18396
+    - 5N2927
+    - 5N2066
+  - term: Vibe Coding
+    desc: 'Refers to the process of creating software with the assistance of AI, rather
+      than writing each line of code manually. This approach allows developers to
+      generate, refine, and iterate on code more efficiently using AI suggestions
+      or natural-language prompts.The term was coined by Andrej Karpathy in February
+      2025. '
+    code:
+    - 5N2927
+    - AI
+  - term: Wi-Fi
+    desc: 'abbr: Wireless Fidelity'
+    see:
+    - Wireless Fidelity (Wi-Fi)
+    code:
+    - 5N0548
+    - 5N0583
+    - 5N2927
+    - 5N2928
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N2093
+  - term: Wireless Fidelity (Wi-Fi)
+    desc: Wireless network protocols commonly used for local area networking of computers
+      and other Wi-Fi enabled electronic equipment.
+    code:
+    - 5N0548
+    - 5N0583
+    - 5N2927
+    - 5N2928
+    - 5N2929
+    - 6N0720
+    - 6N0733
+    - 6N0735
+    - 6N2093
+  - term: Word
+    desc: A binary unit consisting of a any number of bits grouped together and processed
+      as a single unit.
+    see:
+    - 6-bit Byte
+    - Byte
+    - Octet
+    - Nibble
+    - Crumb
+    - Bit
+    code:
+    - 5N18396
+    - 5N0548
+    - 5N2929
+  - term: Workstation
+    desc: A computer systems that are specifically designed and configured to meet
+      the most demanding professional workloads and workflows, with defined features
+      relating to performance, reliability, data integrity, scalability, and expandability.
+    code:
+    - 5N0548
+    - 5N2927
+    - 5N2928
+    - 5N2929
+    - 6N0735
